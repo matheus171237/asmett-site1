@@ -1,0 +1,9 @@
+<a
+href="images/galeria/foto1.jpg"
+data-lightbox="asmett">
+
+<img
+src="images/galeria/foto1.jpg"
+class="img-fluid rounded foto">
+
+</a>
